@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blooming Oasis | Home</title>
+  <!-- Bootstrap CSS Framework Link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- External Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Full container wide navigation menu -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark w-100 custom-nav">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Blooming Oasis</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Top Header displaying Live JavaScript Date & Time -->
+<div class="bg-light text-center py-2 border-bottom">
+  <p class="m-0 font-monospace">Current Date & Time: <span id="dateTimeDisplay">Loading...</span></p>
+</div>
+
+<main class="container my-5">
+  <!-- Plant Matchmaker Quiz Section -->
+  <section class="mb-5 p-4 border rounded shadow-sm bg-white">
+    <h2 class="text-success mb-3">Plant Matchmaker Quiz</h2>
+    <form id="quizForm">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <label class="form-label">Sunlight Available</label>
+          <select class="form-select" id="sunlightSelect">
+            <option value="low">Low Light</option>
+            <option value="indirect">Bright Indirect</option>
+            <option value="direct">Direct Sun</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">Care Level</label>
+          <select class="form-select" id="careSelect">
+            <option value="nofuss">No-Fuss (Hard to kill)</option>
+            <option value="attentive">Attentive Plant Parent</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">Pet Friendliness</label>
+          <select class="form-select" id="petSelect">
+            <option value="safe">Must be Pet-Safe</option>
+            <option value="any">Not a concern</option>
+          </select>
+        </div>
+      </div>
+      <button type="button" id="quizSubmitBtn" class="btn btn-success mt-3">Find My Perfect Plant</button>
+    </form>
+
+    <!-- Dynamic Result Placeholder Output -->
+    <div id="quizResult" class="mt-4 d-none p-3 bg-light border border-success rounded">
+      <h4 class="text-success">✨ Your Perfect Match:</h4>
+      <p id="matchText" class="fw-bold m-0"></p>
+    </div>
+  </section>
+
+  <!-- Collage of Vibrant Plant Photos -->
+  <section class="mb-5">
+    <h2 class="text-center mb-4">Our Lush Gallery</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=500" alt="Plant 1" class="img-fluid rounded shadow-sm w-100"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=500" alt="Plant 2" class="img-fluid rounded shadow-sm w-100"></div>
+      <div class="col-md-4"><img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=500" alt="Plant 3" class="img-fluid rounded shadow-sm w-100"></div>
+    </div>
+  </section>
+
+  <!-- Required Grid Sections -->
+  <section class="row g-4 mb-5">
+    <div class="col-md-6">
+      <div class="p-3 bg-light border rounded">
+        <h3>Popular Houseplants</h3>
+        <p>Monstera Deliciosa, Snake Plants, and Pothos are taking over homes everywhere this season.</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="p-3 bg-light border rounded">
+        <h3>Curated Collections</h3>
+        <p>Explore our 'Pet-Friendly Pack' or the 'Low-Light Survival Kit' curated beautifully by specialists.</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="p-3 bg-light border rounded">
+        <h3>Plant Care Guides</h3>
+        <p>Step-by-step masterclasses on watering cycles, soil preparation, and propagation tactics.</p>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="p-3 bg-light border rounded">
+        <h3>About Blooming Oasis</h3>
+        <p>We are dedicated to bringing high-quality, sustainably sourced green life directly to your doorstep.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collapsible Membership Section using Bootstrap Native Controls -->
+  <section class="mb-5 border rounded p-4 bg-light">
+    <button class="btn btn-outline-dark w-100 text-start d-flex justify-content-between align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#membershipContent">
+      <span class="fw-bold">Exclusive Membership Club (Click to Expand)</span>
+      <span>▼</span>
+    </button>
+    <div class="collapse mt-3" id="membershipContent">
+      <div class="card card-body">
+        Join our VIP circle for 15% off your first order, early access to rare plants, and free monthly tracking consultations with plant doctors!
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Styled Unordered List (Framework Free CSS Styling) -->
+  <section class="mb-5">
+    <h3 class="mb-3">Our Core Plant Varieties</h3>
+    <ul class="custom-styled-list">
+      <li>Succulents & Cacti</li>
+      <li>Tropical Broadleaf Plants</li>
+      <li>Air Purifying Greens</li>
+      <li>Ferns & Aroids</li>
+    </ul>
+  </section>
+
+  <!-- External Link Requirement -->
+  <div class="text-center my-4">
+    <a href="https://www.wikipedia.org" target="_blank" class="btn btn-link">Learn more about Botany (External Link)</a>
+  </div>
+</main>
+
+<!-- Bootstrap & Custom JS Bundle Links -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

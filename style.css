@@ -1,0 +1,63 @@
+/* Custom CSS rules containing absolutely NO Bootstrap assistance for structural requirements */
+
+/* Full-width Menu Navbar Hover Transitions (Requirement 2) */
+.custom-nav .navbar-nav .nav-link {
+    transition: color 0.3s ease, background-color 0.3s ease;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.custom-nav .navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+    background-color: #198754; /* Forest Green Accent */
+}
+
+/* Custom Unordered List Configuration (Requirement 12 / Page 4 Req 5) */
+ul.custom-styled-list {
+    list-style-type: none; /* No standard list style bullets */
+    padding: 0;
+    margin: 20px 0;
+}
+
+ul.custom-styled-list li {
+    background-color: #e2f0d9; /* Background color style */
+    color: #2c5e3b;
+    padding: 12px 20px;
+    margin-bottom: 8px;
+    border: 2px solid #a8d08d; /* Custom solid border line */
+    border-radius: 8px; /* Border radius tracking requirement */
+    transition: all 0.25s linear;
+}
+
+/* Hover Effect tracking configuration requirement */
+ul.custom-styled-list li:hover {
+    background-color: #c5e0b4;
+    color: #1e3f27;
+    transform: translateX(5px);
+    cursor: pointer;
+}
+
+/* Supplemental Custom Framework-Free Utilities */
+.min-height-150 {
+    min-height: 150px;
+}
+
+.max-width-md {
+    max-width: 700px;
+}
+
+.width-120 {
+    width: 120px;
+}
+
+.height-120 {
+    height: 120px;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+.text-sm {
+    font-size: 0.875rem;
+}

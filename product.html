@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | Products</title>
+    <!-- Bootstrap CSS Framework Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Full container wide navigation menu -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark w-100 custom-nav">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Blooming Oasis</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="product.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Top Header displaying Live JavaScript Date & Time -->
+<div class="bg-light text-center py-2 border-bottom">
+    <p class="m-0 font-monospace">Current Date & Time: <span id="dateTimeDisplay">Loading...</span></p>
+</div>
+
+<main class="container my-5">
+    <div class="row">
+        <!-- Product Video Showcase Section -->
+        <div class="col-md-6 mb-4">
+            <div class="ratio ratio-16x9 border rounded overflow-hidden shadow-sm mb-3">
+                <video controls muted autoplay loop>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <h4 class="text-muted">Monstera Growth Stages Video</h4>
+        </div>
+
+        <!-- Specifications Form & Details -->
+        <div class="col-md-6">
+            <h1 class="display-5 fw-bold">Monstera Deliciosa</h1>
+            <p class="text-muted fs-4">$45.00</p>
+            <hr>
+
+            <!-- Product Specifications Grid -->
+            <div class="row my-3 g-2">
+                <div class="col-6"><strong>Light:</strong> Bright Indirect</div>
+                <div class="col-6"><strong>Watering:</strong> Every 1-2 weeks</div>
+                <div class="col-6"><strong>Toxicity:</strong> Toxic to Pets</div>
+                <div class="col-6"><strong>Repotting:</strong> Every 12-18 months</div>
+            </div>
+
+            <!-- Add to Cart with Add-ons options -->
+            <form class="p-3 bg-light border rounded my-4">
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Select Plant Size:</label>
+                    <select class="form-select">
+                        <option>Small (6" Pot)</option>
+                        <option>Medium (10" Pot)</option>
+                        <option>Large (14" Pot)</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Add-ons Bundle Options:</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="potCheck">
+                        <label class="form-check-label" for="potCheck">Premium Ceramic Pot (+$15.00)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="standCheck">
+                        <label class="form-check-label" for="standCheck">Minimalist Wooden Plant Stand (+$20.00)</label>
+                    </div>
+                </div>
+
+                <button type="button" class="btn btn-success w-100 py-2">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Plant Parent Tips / Customer Shared Experiences -->
+    <section class="mt-5 border-top pt-4">
+        <h3 class="mb-4">Plant Parent Tips & Community Care Logs</h3>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="card p-3 shadow-sm">
+                    <blockquote class="blockquote mb-0">
+                        <p class="fs-6">"My Monstera absolute loves being placed about 3 feet back from an East-facing window! I also mist the aerial roots weekly."</p>
+                        <footer class="blockquote-footer mt-1">Sarah M. <cite title="Source Title">(Verified Owner)</cite></footer>
+                    </blockquote>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card p-3 shadow-sm">
+                    <blockquote class="blockquote mb-0">
+                        <p class="fs-6">"Be highly mindful of overwatering. Let the top 2 inches dry completely, or the leaves turn yellow immediately!"</p>
+                        <footer class="blockquote-footer mt-1">David K. <cite title="Source Title">(Verified Owner)</cite></footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Bootstrap & Custom JS Bundle Links -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
